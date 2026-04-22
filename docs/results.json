@@ -1,0 +1,514 @@
+[
+  {
+    "id": "01_photo_low",
+    "timestamp": "2026-04-22T08:50:24",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 18.03,
+    "category": "실사",
+    "style": "인물 포트레이트",
+    "prompt": "Photorealistic portrait of an elderly Korean fisherman at sunrise, weathered face with deep wrinkles, salt-sprayed gray beard, wearing a worn yellow raincoat, 35mm film look, shallow depth of field, soft golden backlight from the ocean horizon, visible skin pores and texture, natural film grain",
+    "revised_prompt": "",
+    "size": "1024x1024",
+    "quality": "low",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 69,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 69
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "image_tokens": 196,
+        "text_tokens": 0
+      },
+      "total_tokens": 265
+    },
+    "actual_cost_usd": 0.0062,
+    "est_cost_usd": 0.006,
+    "image_path": "images/01_photo_low.png",
+    "obsidian_rel_path": "assets/gpt-image-2/01_photo_low.png"
+  },
+  {
+    "id": "02_photo_medium",
+    "timestamp": "2026-04-22T08:51:33",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 42.94,
+    "category": "실사",
+    "style": "인물 포트레이트",
+    "prompt": "Photorealistic portrait of an elderly Korean fisherman at sunrise, weathered face with deep wrinkles, salt-sprayed gray beard, wearing a worn yellow raincoat, 35mm film look, shallow depth of field, soft golden backlight from the ocean horizon, visible skin pores and texture, natural film grain",
+    "revised_prompt": "",
+    "size": "1024x1024",
+    "quality": "medium",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 69,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 69
+      },
+      "output_tokens": 1756,
+      "output_tokens_details": {
+        "image_tokens": 1756,
+        "text_tokens": 0
+      },
+      "total_tokens": 1825
+    },
+    "actual_cost_usd": 0.053,
+    "est_cost_usd": 0.053,
+    "image_path": "images/02_photo_medium.png",
+    "obsidian_rel_path": "assets/gpt-image-2/02_photo_medium.png"
+  },
+  {
+    "id": "03_photo_high",
+    "timestamp": "2026-04-22T08:53:40",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 114.06,
+    "category": "실사",
+    "style": "인물 포트레이트",
+    "prompt": "Photorealistic portrait of an elderly Korean fisherman at sunrise, weathered face with deep wrinkles, salt-sprayed gray beard, wearing a worn yellow raincoat, 35mm film look, shallow depth of field, soft golden backlight from the ocean horizon, visible skin pores and texture, natural film grain",
+    "revised_prompt": "",
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 69,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 69
+      },
+      "output_tokens": 7024,
+      "output_tokens_details": {
+        "image_tokens": 7024,
+        "text_tokens": 0
+      },
+      "total_tokens": 7093
+    },
+    "actual_cost_usd": 0.2111,
+    "est_cost_usd": 0.211,
+    "image_path": "images/03_photo_high.png",
+    "obsidian_rel_path": "assets/gpt-image-2/03_photo_high.png"
+  },
+  {
+    "id": "04_photo_landscape_2k",
+    "timestamp": "2026-04-22T08:55:19",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 86.03,
+    "category": "실사",
+    "style": "풍경 실사",
+    "prompt": "Photorealistic wide landscape of Jeju Island coast at dawn, volcanic black rocks meeting crashing teal waves, low-lying mist, a lone haenyeo (female free-diver) in wetsuit walking along the shore carrying a yellow float, shot on Sony A7R V with 24-70mm lens, f/11, rich dynamic range, subtle lens flare",
+    "revised_prompt": "",
+    "size": "1536x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 82
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      },
+      "total_tokens": 5570
+    },
+    "actual_cost_usd": 0.1651,
+    "est_cost_usd": 0.165,
+    "image_path": "images/04_photo_landscape_2k.png",
+    "obsidian_rel_path": "assets/gpt-image-2/04_photo_landscape_2k.png"
+  },
+  {
+    "id": "05_anime_medium",
+    "timestamp": "2026-04-22T08:56:14",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 41.48,
+    "category": "일러스트",
+    "style": "일본 애니메",
+    "prompt": "Anime illustration in Studio Ghibli style, a young girl with short black hair wearing a red summer yukata stands in a sunflower field under a clear blue sky, soft watercolor textures, gentle breeze lifting her hair, warm afternoon light, hand-drawn linework",
+    "revised_prompt": "",
+    "size": "1024x1024",
+    "quality": "medium",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 58,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 58
+      },
+      "output_tokens": 1756,
+      "output_tokens_details": {
+        "image_tokens": 1756,
+        "text_tokens": 0
+      },
+      "total_tokens": 1814
+    },
+    "actual_cost_usd": 0.053,
+    "est_cost_usd": 0.053,
+    "image_path": "images/05_anime_medium.png",
+    "obsidian_rel_path": "assets/gpt-image-2/05_anime_medium.png"
+  },
+  {
+    "id": "06_anime_portrait_high",
+    "timestamp": "2026-04-22T08:58:09",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 102.11,
+    "category": "일러스트",
+    "style": "캐릭터 포트레이트",
+    "prompt": "Stylized anime character portrait, a cyberpunk Korean heroine with neon-lit silver hair, glowing cyan eye implants, holographic earrings, wearing a matte-black tactical jacket, standing in front of a neon-lit Seoul alleyway at night, rain reflections, cel-shaded, crisp ink outlines",
+    "revised_prompt": "",
+    "size": "1024x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 62,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 62
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      },
+      "total_tokens": 5550
+    },
+    "actual_cost_usd": 0.165,
+    "est_cost_usd": 0.165,
+    "image_path": "images/06_anime_portrait_high.png",
+    "obsidian_rel_path": "assets/gpt-image-2/06_anime_portrait_high.png"
+  },
+  {
+    "id": "07_illust_wide_high",
+    "timestamp": "2026-04-22T08:59:55",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 93.6,
+    "category": "일러스트",
+    "style": "2D 판타지 씬",
+    "prompt": "A lush fantasy 2D illustration panorama — a floating sky island with a cherry-blossom shrine, waterfalls pouring into clouds, tiny airships, a red torii gate in the center, a dragon coiled around the island's underside. Painted in a modern Korean webtoon style, cinematic composition, warm golden-hour lighting",
+    "revised_prompt": "",
+    "size": "1536x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 71,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 71
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      },
+      "total_tokens": 5559
+    },
+    "actual_cost_usd": 0.165,
+    "est_cost_usd": 0.165,
+    "image_path": "images/07_illust_wide_high.png",
+    "obsidian_rel_path": "assets/gpt-image-2/07_illust_wide_high.png"
+  },
+  {
+    "id": "08_illust_ultrawide",
+    "timestamp": "2026-04-22T09:01:41",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 92.89,
+    "category": "일러스트",
+    "style": "극단 와이드 파노라마",
+    "prompt": "Ultra-wide panoramic illustration of a medieval Korean palace courtyard during a royal festival, hundreds of characters in hanbok, lanterns strung across the sky, fireworks above, detailed architectural woodwork of Gyeongbokgung palace, epic webtoon-style flat colors with intricate detailing, left-to-right storytelling composition",
+    "revised_prompt": "",
+    "size": "2048x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 66,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 66
+      },
+      "output_tokens": 4720,
+      "output_tokens_details": {
+        "image_tokens": 4720,
+        "text_tokens": 0
+      },
+      "total_tokens": 4786
+    },
+    "actual_cost_usd": 0.1419,
+    "est_cost_usd": 0.33,
+    "image_path": "images/08_illust_ultrawide.png",
+    "obsidian_rel_path": "assets/gpt-image-2/08_illust_ultrawide.png"
+  },
+  {
+    "id": "09_poster_movie_medium",
+    "timestamp": "2026-04-22T09:02:31",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 36.68,
+    "category": "포스터",
+    "style": "영화 포스터",
+    "prompt": "Dramatic Korean sci-fi film poster, vertical composition. Title at top in bold English: 'ECHOES OF NEON'. A silhouette of a lone figure facing a massive floating geometric shape against a purple-and-magenta dusk sky, brutalist concrete skyline. Subtitle bottom: 'IN THEATERS APRIL 2026'. Minimalist typography, high contrast, cinematic lighting",
+    "revised_prompt": "",
+    "size": "1024x1536",
+    "quality": "medium",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 82
+      },
+      "output_tokens": 1372,
+      "output_tokens_details": {
+        "image_tokens": 1372,
+        "text_tokens": 0
+      },
+      "total_tokens": 1454
+    },
+    "actual_cost_usd": 0.0416,
+    "est_cost_usd": 0.041,
+    "image_path": "images/09_poster_movie_medium.png",
+    "obsidian_rel_path": "assets/gpt-image-2/09_poster_movie_medium.png"
+  },
+  {
+    "id": "10_poster_movie_high",
+    "timestamp": "2026-04-22T09:04:13",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 89.25,
+    "category": "포스터",
+    "style": "영화 포스터",
+    "prompt": "Dramatic Korean sci-fi film poster, vertical composition. Title at top in bold English: 'ECHOES OF NEON'. A silhouette of a lone figure facing a massive floating geometric shape against a purple-and-magenta dusk sky, brutalist concrete skyline. Subtitle bottom: 'IN THEATERS APRIL 2026'. Minimalist typography, high contrast, cinematic lighting",
+    "revised_prompt": "",
+    "size": "1024x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 82
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      },
+      "total_tokens": 5570
+    },
+    "actual_cost_usd": 0.1651,
+    "est_cost_usd": 0.165,
+    "image_path": "images/10_poster_movie_high.png",
+    "obsidian_rel_path": "assets/gpt-image-2/10_poster_movie_high.png"
+  },
+  {
+    "id": "11_infographic",
+    "timestamp": "2026-04-22T09:06:09",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 102.76,
+    "category": "포스터",
+    "style": "인포그래픽 (가로)",
+    "prompt": "Clean modern infographic (landscape) titled 'How a Transformer Works', sleek isometric design. Four labeled blocks connected with arrows: 'TOKENIZE', 'EMBED', 'ATTENTION', 'DECODE'. Soft pastel palette (mint, coral, cream). Small icons per block. Header bar with OpenAI-style logo mark (not the actual logo). Subtle grid paper background",
+    "revised_prompt": "",
+    "size": "1536x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 82
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      },
+      "total_tokens": 5570
+    },
+    "actual_cost_usd": 0.1651,
+    "est_cost_usd": 0.165,
+    "image_path": "images/11_infographic.png",
+    "obsidian_rel_path": "assets/gpt-image-2/11_infographic.png"
+  },
+  {
+    "id": "12_poster_2k_square",
+    "timestamp": "2026-04-22T09:08:30",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 128.15,
+    "category": "포스터",
+    "style": "2K 정방형 포스터",
+    "prompt": "High-resolution 2K museum exhibition poster, square format. Centered bold serif title: 'SILENCE / 沈默'. Below in smaller English: 'A Retrospective · Seoul Museum of Modern Art · May 2026'. Background: abstract ink-wash composition evoking mountains and fog, deep blacks bleeding into warm cream paper. Tiny sponsor logos (fictional) along bottom edge. Award-winning editorial design aesthetic",
+    "revised_prompt": "",
+    "size": "2048x2048",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 92,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 92
+      },
+      "output_tokens": 14272,
+      "output_tokens_details": {
+        "image_tokens": 14272,
+        "text_tokens": 0
+      },
+      "total_tokens": 14364
+    },
+    "actual_cost_usd": 0.4286,
+    "est_cost_usd": 0.844,
+    "image_path": "images/12_poster_2k_square.png",
+    "obsidian_rel_path": "assets/gpt-image-2/12_poster_2k_square.png"
+  },
+  {
+    "id": "13_text_en_medium",
+    "timestamp": "2026-04-22T09:09:23",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 40.09,
+    "category": "텍스트",
+    "style": "영문 타이포그래피",
+    "prompt": "A minimalist greeting card design featuring the exact phrase \"HAPPY BIRTHDAY, JOON!\" in large bold sans-serif, centered, on a pale cream background with small confetti illustrations scattered around. Below the main text, a smaller handwritten cursive line reads exactly \"with love from the team\". Clean, professional stationery look",
+    "revised_prompt": "",
+    "size": "1024x1024",
+    "quality": "medium",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 71,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 71
+      },
+      "output_tokens": 1756,
+      "output_tokens_details": {
+        "image_tokens": 1756,
+        "text_tokens": 0
+      },
+      "total_tokens": 1827
+    },
+    "actual_cost_usd": 0.053,
+    "est_cost_usd": 0.053,
+    "image_path": "images/13_text_en_medium.png",
+    "obsidian_rel_path": "assets/gpt-image-2/13_text_en_medium.png"
+  },
+  {
+    "id": "14_text_korean_high",
+    "timestamp": "2026-04-22T09:11:34",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 117.83,
+    "category": "텍스트",
+    "style": "한글 간판",
+    "prompt": "A photorealistic close-up of a traditional Korean restaurant signboard hanging under wooden eaves. The signboard displays the Korean text \"우리집 국밥\" in elegant brush calligraphy, carved into dark wood with gold leaf filling. Smaller line below in hangul: \"1973년 개업\". Soft lantern light illuminates the sign at dusk, subtle rain on the wood surface",
+    "revised_prompt": "",
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 85,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 85
+      },
+      "output_tokens": 7024,
+      "output_tokens_details": {
+        "image_tokens": 7024,
+        "text_tokens": 0
+      },
+      "total_tokens": 7109
+    },
+    "actual_cost_usd": 0.2111,
+    "est_cost_usd": 0.211,
+    "image_path": "images/14_text_korean_high.png",
+    "obsidian_rel_path": "assets/gpt-image-2/14_text_korean_high.png"
+  },
+  {
+    "id": "15_text_dense_poster",
+    "timestamp": "2026-04-22T09:13:24",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 97.15,
+    "category": "텍스트",
+    "style": "대량 텍스트 포스터",
+    "prompt": "A vintage-style lecture poster (landscape), art-nouveau decorative border. Top headline in tall condensed serif reading exactly: \"THE FUTURE OF GENERATIVE AI\". Middle paragraph, three lines justified, reading exactly: \"A public lecture series exploring how large models reshape creativity, education, and the everyday craft of building software. Hosted by the Institute of Applied Intelligence.\". Bottom line reading exactly: \"Saturday · May 16, 2026 · 7PM · Lecture Hall B\". Warm beige paper texture, deep navy ink",
+    "revised_prompt": "",
+    "size": "1536x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 111,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 111
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      },
+      "total_tokens": 5599
+    },
+    "actual_cost_usd": 0.1652,
+    "est_cost_usd": 0.165,
+    "image_path": "images/15_text_dense_poster.png",
+    "obsidian_rel_path": "assets/gpt-image-2/15_text_dense_poster.png"
+  },
+  {
+    "id": "16_text_bilingual",
+    "timestamp": "2026-04-22T09:15:01",
+    "ok": true,
+    "status_code": 200,
+    "latency_s": 83.96,
+    "category": "텍스트",
+    "style": "한영 혼용 포스터",
+    "prompt": "A modern bilingual poster (portrait) for a coffee shop, cream background. Top bold Korean phrase: \"오늘의 커피\". Below it, in smaller English italic: \"Today's Brew — Ethiopia Yirgacheffe\". A photorealistic illustration of a ceramic pour-over dripper with coffee beans scattered. Bottom small Korean text: \"매일 오전 7시부터 오픈\". Bottom small English: \"Open daily from 7AM · LEMUR COFFEE\". Warm natural morning light, editorial magazine layout",
+    "revised_prompt": "",
+    "size": "1024x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque",
+    "usage": {
+      "input_tokens": 111,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 111
+      },
+      "output_tokens": 5488,
+      "output_tokens_details": {
+        "image_tokens": 5488,
+        "text_tokens": 0
+      },
+      "total_tokens": 5599
+    },
+    "actual_cost_usd": 0.1652,
+    "est_cost_usd": 0.165,
+    "image_path": "images/16_text_bilingual.png",
+    "obsidian_rel_path": "assets/gpt-image-2/16_text_bilingual.png"
+  }
+]

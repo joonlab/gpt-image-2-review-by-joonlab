@@ -1,0 +1,34 @@
+# ===== Node / Next.js =====
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel
+web/.env*.local
+**/dist/
+**/build/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Large raw assets (API 테스트 원본) =====
+# 원본 PNG은 web/public/gallery/ 안의 WebP 최적화본만 커밋
+images/*.png
+# 전사용 mp3 원본
+transcripts/*.mp3
+# 전사 raw json (크기 큼, key_points 유지)
+transcripts/transcript_raw.json
+
+# ===== Logs / tmp =====
+*.log
+docs/run_log.txt
+
+# ===== Secrets (혹시 모를 안전장치) =====
+.env
+.env.*
+!.env.example

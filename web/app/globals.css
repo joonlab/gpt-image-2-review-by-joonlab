@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pretendard Variable */
+@font-face {
+  font-family: "Pretendard Variable";
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/PretendardVariable.woff2")
+    format("woff2-variations");
+}
+
+:root {
+  --color-fg: #111111;
+  --color-fg-muted: #6b6b6b;
+  --color-border: #eaeaea;
+  --color-bg: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--color-fg);
+  background: var(--color-bg);
+  font-feature-settings: "ss01", "ss02", "kern";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* 얇고 미니멀한 구분선 */
+hr {
+  border: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+/* Selection */
+::selection {
+  background: #a50034;
+  color: #ffffff;
+}
+
+/* 코드 블록 — 미니멀 스타일 */
+pre,
+code,
+kbd,
+samp {
+  font-family: "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
+}
+
+pre {
+  line-height: 1.55;
+}
+
+/* Scrollbar (WebKit) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;
+}
+
+/* 접근성 — reduced-motion 대응 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
